@@ -17,7 +17,7 @@ Página creada con Markdown y GitHub Pages.
 
 ## Imagen
 
-![Mi avatar de GitHub](https://github.com/asir-mariam.png)
+![Mi avatar de GitHub](https://github.com/asir-mariam.png?size=200)
 
 ## Más páginas
 
